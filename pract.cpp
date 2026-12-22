@@ -8,6 +8,6 @@ int main () {
     output.open("score.txt");
 
     output<<"My"<<" "<<"Name"<<" "<<"is"<<" "<<"Khan"<<endl;
-
+    cout<<"My name is khan"<<endl;
     output.close();
 }
